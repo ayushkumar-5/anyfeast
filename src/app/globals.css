@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --background: #fef9f5;
+  --foreground: #1a1a1a;
+  --red-primary: #F54748;
+  --yellow-primary: #FDC55E;
+  --gray-nav: #6B7280;
+  --gray-border: #E5E7EB;
+  --gray-input: #F3F4F6;
+  --background-hero-start: #fef9f5;
+  --background-hero-end: #fce8e0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-red-primary: var(--red-primary);
+  --color-yellow-primary: var(--yellow-primary);
+  --color-gray-nav: var(--gray-nav);
+  --color-gray-border: var(--gray-border);
+  --color-gray-input: var(--gray-input);
+  --font-sans: var(--font-poppins);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Input/button resets for consistency */
+input,
+button {
+  font-family: inherit;
+}
+
+/* Hide scrollbar for horizontal scroll areas */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Confetti explosion (result dashboard) */
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  left: 50%;
+  top: -10px;
+  border-radius: 2px;
+  animation: confetti-fall var(--duration, 2s) var(--delay, 0s) ease-out forwards;
+  transform: translateX(var(--x, 0));
+  opacity: 0.9;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateX(var(--x, 0)) translateY(0) rotate(0deg);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(calc(var(--x, 0) * 0.5)) translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}

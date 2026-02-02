@@ -2,6 +2,8 @@
 
 **AnyFeast** is a next-generation food/tech platform that combines personalized AI meal planning with a curated marketplace of global recipe kits. It helps users discover, cook, and share authentic meals from around the world.
 
+**FIGMA DESIGN LINK**: https://www.figma.com/design/zH8UfAZkEhXDHcQJi0dHH7/anyfeast?node-id=0-1&t=WFS343n16yZZbGKy-1
+
 
 <img width="1248" height="711" alt="Screenshot 2026-02-02 at 1 03 00 PM" src="https://github.com/user-attachments/assets/b4824d63-9700-4456-ac0e-299fe6d9f6aa" />
 
